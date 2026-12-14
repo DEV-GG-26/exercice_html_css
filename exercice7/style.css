@@ -1,0 +1,11 @@
+li{
+    color:green;
+}
+
+li:nth-child(even){
+    color:blue;
+}
+
+ul:hover li:nth-child(odd) {
+    color: black;
+}

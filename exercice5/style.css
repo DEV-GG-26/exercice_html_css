@@ -1,0 +1,23 @@
+h1 {
+    color:red;
+}
+#w3 {
+    color: yellowgreen;
+}
+#contenu {
+    background-color: lightgray;
+}
+#seconD {
+    text-align: right;
+}
+#seconD p {
+    font-size: 2em;
+}
+#seconD img{
+    width:200px; 
+    height:200px;
+}
+#contenu img{
+    width:200px; 
+    height:200px;
+}

@@ -1,0 +1,30 @@
+h1{
+    color:red;
+    text-align: center;
+    font-size: 4.25em;
+}
+h3{
+    color:blue;
+    font-size: 2em;
+}
+p:not(#article3 p){
+    background-color: grey;
+}
+strong{
+    font-style: normal;
+    color: yellowgreen;
+}
+em{
+    font-style: normal;
+    font-size: 1.5em;
+    text-decoration : underline;
+    color: orange;
+}
+#article3 p{
+    background-color: pink;
+}
+#article2 h3{
+    color: green;
+    text-align: right;
+    text-decoration : underline;
+}

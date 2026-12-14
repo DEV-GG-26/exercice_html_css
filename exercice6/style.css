@@ -1,0 +1,18 @@
+h1:hover{
+    color:green;
+}
+h1{
+    color:blue;
+}
+p:active{
+    background-color: grey;
+}
+#w3:visited{
+    color: lightgrey;
+}
+#w3:link{
+    color:orange;
+}
+#picture:hover{
+    display: none;
+}
