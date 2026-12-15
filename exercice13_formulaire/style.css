@@ -1,0 +1,21 @@
+table{
+    border-collapse: collapse;
+    border: 3px double purple;
+    font-family: sans-serif;
+}
+caption {
+  padding: 10px;
+  font-weight: bold;
+  color: purple;
+  font-size: 1.5rem;
+}
+td, th {
+  border: 1px solid black;
+  padding: 8px 10px;
+  text-align: center;
+}
+.th1{
+    font-family: sans-serif;
+    font-weight: bold;
+    background-color: lightblue;
+}
