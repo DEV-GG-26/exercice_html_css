@@ -35,22 +35,57 @@
             <legend>Vous préférez:</legend>
             <div>
                 <label for="base">Le HTML</label>
-                    <input type="checkbox" id="base" name="base" value="HTML" checked/>
+                    <input type="checkbox" id="base" name="multiple" value="HTML" checked/>
             </div>
             <div>
                 <label for="style">Le CSS</label>
-                    <input type="checkbox" id="style" name="style" value="CSS"/>
+                    <input type="checkbox" id="style" name="multiple" value="CSS"/>
             </div>
             <div>
                 <label for="mouv">Le JavaScript</label>
-                    <input type="checkbox" id="mouv" name="mouv" value="JavaScript"/>
+                    <input type="checkbox" id="mouv" name="multiple" value="JavaScript"/>
             </div>
             <div>
                 <label for="rien">Ne rien faire</label>
-                    <input type="checkbox" id="rien" name="rien" value="rien"/>
+                    <input type="checkbox" id="rien" name="multiple" value="rien"/>
             </div>
         </fieldset>
-        <input type="submit" name="submit">
+        <fieldset>
+            <legend>Vous vous levez:</legend>
+            <div>
+                <label for="matin">Le matin</label>
+                    <input type="radio" id="matin" name="choix" value="matin" checked/>
+            </div>
+            <div>
+                <label for="midi">Le midi</label>
+                    <input type="radio" id="midi" name="choix" value="midi"/>
+            </div>
+            <div>
+                <label for="soir">Le soir</label>
+                    <input type="radio" id="soir" name="choix" value="soir"/>
+            </div>
+            <div>
+                <label for="retard">En retard !</label>
+                    <input type="radio" id="retard" name="choix" value="retard"/>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Fin du formulaire</legend>
+            <label for="assez">Vous en avez assez ?</label>
+            <select id="assez" name="assez">
+                <optgroup label="Team Pas encore">
+                    <option value="1" selected>J'en veux plus</option>
+                    <option value="2">C'est super !</option>
+                </optgroup>
+                <optgroup label="Team Oula">
+                    <option value="3">J'en ai marre</option>
+                    <option value="4">Pitié !</option>
+                </optgroup>
+            </select>
+            <br>
+            <input type="submit" value="Envoyer">
+            <input type="reset" value="Reset">
+        </fieldset>
     </form>
 </body>
 </html>
