@@ -1,0 +1,137 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #e9eff6;
+    margin: 0%;
+}
+
+h1 {
+    background: #1a66d2;
+    color: white;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0%;
+}
+
+/* regroupe contL et contR */
+.groupP {
+    display: flex;
+    align-items: center;
+    gap: 0px 5%;
+    margin: 25px 50px 25px 15px;
+}
+
+/*contL*/
+.contL {
+    border: 1.5px solid blue;
+    border-radius: 25px;
+    background-color: white;
+    padding: 25px 25px 80px 25px;
+    display: flex;
+    flex: 4; /* 4 fois plus large que contR */
+    flex-direction: column;
+    gap: 15px 0px;
+}
+
+/*transforme les enfants directs en flex*/
+.contL > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px 0px;
+}
+
+.contL p {
+    margin: 0%;
+    font-size: 14px;
+    color: #333333;
+}
+
+.contL p:nth-of-type(1) {
+    align-self: flex-start;
+}
+
+.contL p:nth-of-type(2) {
+    align-self: flex-end;
+    border-radius: 12px;
+    background-color: #e3ebf3;
+    padding: 12px 15px;
+    width: 45%;
+}
+
+/*contR*/
+.contR {
+    border: 1.5px solid blue;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    padding: 25px 30px; 
+    flex: 1; /* Prend le reste de la place à droite */
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px 0px;
+    box-shadow: 2px 3px 6px black;
+}
+
+.contR h3 {
+    text-align: left;
+    font-size: 16px;
+    color: blue;
+    margin: 0%;
+}
+
+.contR ul {
+    list-style: none; /* enlève les puces */
+    text-align: left;
+    margin: 0%;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px 0px;
+    font-size: 14px;
+    color: #333333;
+}
+
+/*contB*/
+.contB {
+    border: 1.5px solid blue;
+    border-radius: 20px;
+    background-color: #ffffff;
+    padding: 8px 12px;
+    margin: 0px 15px 25px 15px;
+    width: 72%;
+    display: flex;
+    align-items: center;
+    gap: 0px 15px;
+    box-shadow: 2px 3px 6px black;
+}
+
+.contB label {
+    flex: 1;
+    display: flex;
+}
+
+.contB input[type="text"] {
+    width: 100%;
+    border: 1.5px solid blue;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 14px;
+    outline: none;
+}
+
+.contB p {
+    margin: 0%;
+    font-weight: bold;
+    font-size: 14px;
+    color: blue;
+}
+
+.contB input[type="submit"] {
+    background-color: #0b3c8a;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 14px;
+}

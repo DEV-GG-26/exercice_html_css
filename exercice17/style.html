@@ -1,0 +1,50 @@
+<!doctype HTML>
+
+<html lang="fr">
+    <head>
+    <meta charset="utf-8">
+    <title>Exercice-17</title>
+    <link rel="stylesheet" href="style.css" >
+    </head>
+    <body>
+        <h1>Tchat</h1>
+
+<!-- Groupe les blocs de gauche "flex" et de droite "grid" -->
+        <div class="groupP">
+
+<!-- Bloc à gauche -->
+            <div class="contL">
+                <div id="news1">
+                    <p>Bonjour à tous, la réunion de ce matin est-elle maintenue ?</p>
+                    <p>Oui, elle commence à 10 h dans la salle A. Pensez à apporter vos notes.</p>
+                </div>
+                <div id="news2">
+                    <p>Parfait, merci pour l'information. Je prépare le compte rendu de la semaine.</p>
+                    <p>Je peux relire ton document avant l'envoi si tu veux.</p>
+                </div>
+                <div id="news3">
+                    <p>Avec plaisir, je te le partage dès qu'il est terminé.</p>
+                    <p>Très bien, à tout à l'heure !</p>
+                </div>
+            </div>
+
+<!-- Bloc à droite -->
+            <div class="contR">
+                <h3 >Liste des utilisateurs</h3>
+                <ul>
+                    <li>Camille Dupont</li>
+                    <li>Lucas Martin</li>
+                    <li>Inès Bernard</li>
+                    <li>Thomas Petit</li>
+                </ul>
+            </div>
+        </div>
+
+<!-- Bloc en bas -->
+        <div class="contB">
+            <label><input type="text" id="nom" name="nom" minlength="2" maxlength="20" placeholder="Entrez un message ici"></label>
+            <p>Pseudo</p>
+            <input type="submit" id="submit" name="envoyer" value="Envoyer">
+        </div>
+    </body>
+</html>
