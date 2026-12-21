@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Danfo&family=Fascinate&family=swap');
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+ /*Utiliser la police depuis le répertoire du projet */
+@font-face {
+    font-family: "Poppins";
+    src: url("font/Fascinate-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+#p1{
+    font-family: "Fascinate",Times, sans-serif;
+    font-weight: 800;
+}
+
+
+/*Importer la police */
+.danfo-texte {
+    font-family: "Danfo", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+/*Autre méthode pour importer la police */
+.kablammo {
+    font-family: "Kablammo", system-ui, sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:"MORF" 0;
+}
