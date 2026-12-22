@@ -1,0 +1,157 @@
+:root{
+  --color1: #ffffff;
+  --color2: #6d28d9; 
+  --color3: #f3f4f6;  
+  --size1: 16px;
+  --size2: 32px;
+  --radius: 12px;
+  --grease: 700;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--color1);
+  color: #1f2937;
+}
+
+a {
+  color: var(--color2);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color2);
+  outline-offset: 3px;
+}
+
+.hero a:focus-visible {
+  outline-color: var(--color1);
+}
+
+.skip-link {
+  display: block;
+  padding: 8px var(--size1);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--size1);
+  padding: var(--size1);
+  background: var(--color3);
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: var(--grease);
+  color: var(--color2);
+}
+
+.nav {
+  display: flex;
+  gap: var(--size1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero {
+  margin: var(--size1);
+  padding: var(--size2) var(--size1);
+  border-radius: var(--radius);
+  text-align: center;
+  background: var(--color2);
+  color: var(--color1);
+}
+
+.hero h1 {
+  margin: 0 0 var(--size1);
+  font-size: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 8px var(--size1);
+  border-radius: var(--radius);
+  font-weight: var(--grease);
+  background: var(--color1);
+  color: var(--color2);
+}
+
+.artists {
+  padding: var(--size1);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--size1);
+}
+
+.card {
+  padding: var(--size1);
+  border-radius: var(--radius);
+  border-top: 6px solid var(--color2);
+  background: var(--color3);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--color2);
+}
+
+.footer {
+  padding: var(--size1);
+  text-align: center;
+  background: var(--color3);
+}
+
+@media (min-width: 40em) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 64em) {
+  .hero {
+    margin: var(--size2);
+    padding: 64px var(--size2);
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .artists {
+    padding: var(--size2);
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--size2);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+:root {
+  --color1: #000000; 
+  --color2: #7c3aed;
+  --color3: #0d0d0d; 
+}
+body {
+  color: #bdc5d1;
+}
+.hero {
+  color: #ffffff;
+}
+.button {
+  background: #ffffff;
+}
+}
