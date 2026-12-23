@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="fr">
+
+<!-- SEO -->
+<!-- 
+Le SEO optimise les pages web d'un site pour les moteurs de recherche traditionnels.
+Il se construit autour d'un contenu éditorial de qualité, des critères d'accessibilité, du respect des règles sémantiques et des bonnes pratiques du code.
+
+a) un lien cliquable vers son site { le lien }
+b) le trafic organique + le nombre de backlinks + le temps passé sur le site { Des indicateurs de performance }
+c) produire un contenu optimisé + obtenir des liens entrants { valoriser avant tout le site lui-même = source d'autorité }
+d) générer des volumes importants de visiteurs { visiteurs peu qualifiés ne consultant qu'une ou deux pages maximum = qualité du trafic faible }
+-->
+
+<!-- GEO  -->
+<!--
+Le GEO optimise les contenus pour être cités dans les réponses des moteurs génératifs comme ChatGPT, Gemini ou les AI Overviews de Google.
+Il est important de le concevoir comme une extension du SEO.
+
+a) visibilité du contenu généré { mention dans l'IA} => Réponses directes du contenu de la page dès le début !
+b) fréquence des citations + visibilité des réponses générées + part de voix face aux concurrents { Des indicateurs de performance }
+c) performance ++++ en dehors de son propre site "des informations issues d’articles de presse, de bases de données, de critiques ou d’avis" 
+    { la réputation externe = source de l’autorité }
+d) Un clic depuis une réponse IA a généralement une intention précise { taux de conversion plus élevé que le SEO = forte qualité du trafic }
+-->
+
+<!-- Bonnes pratiques
+°Créer des MetaExtensions
+°Créer fichier robots.txt
+°Créer des en-têtes X-Robots-Tag
+°Créer un bloc de code type => Schema.org ( écrit en JSON-LD) { dans le <head> du fichier html }
+°Tester son bloc de code aux normes Schema.org => https://validator.schema.org/
+°Créer un fichier llms.txt
+-->
+
+<!-- 
+sources:  1) https://blog.hubspot.fr/marketing/geo-generative-engine-optimization#strategies-geo
+          2) https://developers.google.com/search/docs/fundamentals/gen-ai-controls?hl=fr
+          3) https://wiki.whatwg.org/wiki/MetaExtensions
+          4) https://www.maison-graciet.fr/actualites-ia/geo-vs-seo/ 
+          5) https://www.blogdumoderateur.com/seo-geo-5-differences/
+          6) https://schema.org/ { vocabulaire partagé open source de données structurées pour le web }
+          7) https://www.webrankinfo.com/dossiers/conseils/balise-meta-robots
+-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparateur d’offres d’hébergement web - Décembre 2026</title>
+  <meta name="description" content="Développeur freelance DWWM comparant les offres d'hébergement web">
+  <meta name="robots" content="none"> <!-- Ne pas indexer ni consulter les liens de la page -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="conteneur">
+      <h1>Comparateur d’offres d’hébergement web</h1>
+      <p>Un blog, un forum, un site ou une application doit répondre à vos attentes. 
+          Tout commence par le choix d’un hébergeur web adapté à vos exigences, qu'elles soient de prix, de fiabilité ou de performance.</p> 
+      <p>Consultez ce comparatif des offres d’hébergement web.</p>
+      <nav aria-label="Sommaire">
+        <ul>
+          <li><a href="#choisir">Choisir</a></li>
+          <li><a href="#context">Offres</a></li>
+          <li><a href="#comparatif">Comparatif</a></li>
+          <li><a href="#reperes">Repères</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <section id="choisir">
+      <h2>Quel hébergement web choisir pour un site e-commerce d'une petite entreprise ?</h2>
+      <p>Pour un site e-commerce de petite entreprise, un hébergement VPS infogéré.
+          situé en France convient, à partir de 9,99 € HT par mois, car ce type d'offre
+          couvre un trafic faible sans maintenance du serveur.</p>
+      <p>L'hébergement VPS infogéré a des ressources dédiées sur une partie d'un serveur le restant est aloué à d'autres sites :
+          les performances du site e-commerce sont maintenue.
+          Un VPS nu ou infogéré est préférable pour une boutique en ligne active
+          ou une application métier.</p>
+      <ol>
+        <li>
+          <strong>Fiabilité :</strong> 
+            la qualité du contrat signé avec l'hébergeur doit inclure une garantie de disponibilité, une garantie de temps de rétablissement 
+              et le périmètre de l’infogérance. L'infogérance doit permettre une surveillance proactive 24h/24 et 7j/7, les mises à jour automatiques
+              du système, des sauvegardes régulières et une restauration rapide en cas de problème.</li>
+        <li>
+          <strong>Performance :</strong> 
+            Les VPS infogérés n'ont pas les mêmes capacités matérielles. Idéalement, les SSD NVMe avec des cœurs dédiés doivent être privilégiés pour leur vitesse 
+              et leur résistance. La bande passante doit comporter un minimum de 500 Mbit/s avec un trafic illimité.</li>
+        <li>
+          <strong>Prix :</strong> 
+            La tarification doit correspondre à un prix réel sur plusieurs années. Les frais d'installation, de migration, des sauvegardes, du nom de domaine, 
+              des licences logicielles et le tarif de renouvellement doivent être connus à l'avance.</li>
+        <li><strong>Éco-responsabilité :</strong> 
+            L'écologie se situe même dans un hébergement VPS : la durée de vie du matériel et l'usage d'énergies renouvelables alimentant le datacenter. 
+              Sans oublier l'efficacité énergétique du centre de données, évaluée par un indicateur clé : le PUE. 
+              Plus cet indice est proche de 1, plus le centre est économe en énergie.</li>
+        <li><strong>Made in France :</strong> 
+            Choisir un hébergeur se situant en France est la garantie du respect des lois françaises, de la conformité avec le RGPD et de l'assurance de
+              ne pas être contraint par des lois extraterritoriales étrangères.</li>
+      </ol>
+    </section>
+
+    <section id="context">
+      <h2>Quelle est la différence entre les offres d'hébergement web ?</h2>
+      <p>Les offres d'hébergement web se distinguent principalement par une différence majeure concernant le partage des ressources matérielles. 
+          En second lieu, une deuxième différence apparaît sur le plan de l'autonomie technique, avec ou sans infogérance.</p>
+      <div class="grid">
+        <article class="offre">
+          <h3>Hébergement mutualisé</h3>
+          <p>L'hébergement mutualisé est le partage des ressources d'un même serveur physique entre plusieurs sites web. On peut le comparer à
+              une colocation : tous les sites utilisent le même espace et les mêmes équipements en simultané.</p>
+          <ul>
+            <li>Public cible : particuliers, blogueurs, associations et petites entreprises disposant d'un site vitrine à trafic faible sans compétences techniques</li>
+            <li>Prix indicatif : dès 1,99€ HT par mois</li>
+            <li>Limite principale :  Ressources partagées sans garantie de fiabilité ni de performance. Il est impossible d'installer des logiciels sur mesure. 
+              L'ensemble de l'administration technique est gérée par l'hébergeur.</li>
+          </ul>
+        </article>
+        <article class="offre">
+          <h3>Hébergement VPS</h3>
+          <p>L'hébergement VPS est dans un serveur physique divisé en plusieurs serveurs indépendants, avec des ressources prédéfinies. 
+              Il offre davantage de stabilité, de fiabilité et de sécurité qu'un hébergement mutualisé.</p>
+          <ul>
+            <li>Public cible : PME, sites e-commerce, développeurs et entreprises ayant besoin de stabilité et de sécurité.</li>
+            <li>Prix indicatif : dès 3,89€ HT par mois</li>
+            <li>Limite principale : Ressources matérielles prédéfinies et nécessité de compétences d'administration.</li>
+          </ul>
+        </article>
+        <article class="offre">
+          <h3>Hébergement cloud</h3>
+          <p>L'hébergement cloud....</p>
+          <ul>
+            <li>Public cible : </li>
+            <li>Prix indicatif : </li>
+            <li>Limite principale : </li>
+          </ul>
+        </article>
+        <article class="offre">
+          <h3>Hébergement dédié</h3>
+          <p>L'hébergement dédié....</p>
+          <ul>
+            <li>Public cible : </li>
+            <li>Prix indicatif : </li>
+            <li>Limite principale : </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="comparatif">
+      <h2>Tableau comparatif des hébergements web en France</h2>
+      <div class="tableau">
+        <table>
+          <caption id="titreT"></caption>
+          <thead>
+            <tr>
+              <th scope="col">Offre</th>
+              <th scope="col">Prix indicatif</th>
+              <th scope="col">Critère clé</th>
+              <th scope="col">Limites</th>
+              <th scope="col">Public cible</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Mutualisé</th>
+              <td>[€/mois]</td>
+              <td>[critère]</td>
+              <td>[limite]</td>
+              <td>[public]</td>
+            </tr>
+            <tr>
+              <th scope="row">VPS</th>
+              <td>[€/mois]</td>
+              <td>[critère]</td>
+              <td>[limite]</td>
+              <td>[public]</td>
+            </tr>
+            <tr>
+              <th scope="row">Cloud</th>
+              <td>[€/mois]</td>
+              <td>[critère]</td>
+              <td>[limite]</td>
+              <td>[public]</td>
+            </tr>
+            <tr>
+              <th scope="row">Dédié</th>
+              <td>[€/mois]</td>
+              <td>[critère]</td>
+              <td>[limite]</td>
+              <td>[public]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="reperes">
+      <h2>Les repères selon le profil du site:</h2>
+      <p></p>
+      <p></p>
+    </section>
+  </main>
+
+  <footer>
+
+  </footer>
+
+</body>
+</html>
